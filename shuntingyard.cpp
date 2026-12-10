@@ -30,7 +30,7 @@ double applyFunc(const std::string& func, double arg1, double arg2) {
     else throw std::runtime_error("invalid func");
 }
 
-double calculate(std::string expr) {
+double calculate(const std::string& expr) {
     std::stack<double> numStack;
     std::stack<char> opStack;
     std::stack<char> unaryStack;
